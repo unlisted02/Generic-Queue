@@ -1,0 +1,6 @@
+*.out
+*.o
+bin/
+.vscode/
+build/
+build-linux/
